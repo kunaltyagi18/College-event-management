@@ -69,7 +69,7 @@ npm install
 2. Create `.env` file:
 ```env
 PORT=5000
-MONGODB_URI=mongodb://localhost:27017/college-events
+MONGODB_URI=mongodb://localhost:xyz/college-events
 JWT_SECRET=your_secret_key
 CLIENT_URL=http://localhost:5173
 ```
