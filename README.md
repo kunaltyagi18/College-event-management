@@ -99,8 +99,6 @@ npm run dev
 
 4. Open browser at `http://localhost:5173`
 
-## 📸 Screenshots
-
 ### Home Page
 Landing page with video background and feature highlights.
 
